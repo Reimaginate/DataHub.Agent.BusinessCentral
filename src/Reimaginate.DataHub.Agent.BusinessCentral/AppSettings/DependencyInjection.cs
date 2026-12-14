@@ -5,6 +5,7 @@ using Reimaginate.DataHub.Agent.BusinessCentral.Services.BusinessCentralODataSer
 using Reimaginate.DataHub.Agent.BusinessCentral.Services.DataHubEntityCache;
 using Reimaginate.DataHub.Client.Config;
 using Reimaginate.ProcessingLockService;
+using Reimaginate.ProcessingLockService.Redis;
 
 namespace Reimaginate.DataHub.Agent.BusinessCentral.AppSettings;
 
